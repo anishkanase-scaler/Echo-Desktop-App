@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "VibeExtract",
+  "version": "2.10.3",
+  "description": "Select elements on web pages and export them as a standalone HTML file with inline styles.",
+  "permissions": ["activeTab", "scripting", "webNavigation", "storage", "downloads", "clipboardWrite"],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["contentScript.js"],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ]
+}
