@@ -1,4 +1,4 @@
-# VibeExtract
+# Echo
 
 A Chrome extension that lets you visually select any element on a webpage and export it as a pixel-perfect, standalone component — ready for Claude, React, Tailwind, or any frontend framework.
 
